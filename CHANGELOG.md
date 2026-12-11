@@ -3,6 +3,11 @@
 This is a list of all the updates made to our budgeting program.
 
 ---
+
+## December 11 2026
+- fixed issues in the proposal, updated and upgraded logic flow and everything in the proposal and made a new flowchart.
+
+---
 ## October 5 2026
 - fixed issues in the proposal and the changelog.
 ---
